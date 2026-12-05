@@ -1,1 +1,1 @@
-# Basics-of-python
+# Basics-of-python for learning basics of python
